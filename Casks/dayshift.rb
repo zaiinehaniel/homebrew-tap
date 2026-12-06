@@ -1,13 +1,13 @@
 cask "dayshift" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.2"
-  sha256 arm:   "8dfabed3dbdd1f0cafcb974b076d38b00818f87cfd52735219d53077436394e2",
-         intel: "c761a80f015141de10217a6310c06499f929962c4b80087abb5029c316b588a0"
+  version "0.2.0"
+  sha256 arm:   "0408b7be5ad9d8c4cd4ec258b2902d726268a584722d6e98c5279a29a5396390",
+         intel: "4d00b2dd5d02594fd7bfc8609568ebd24122ddacacc4f0e8366753f1f10dfc0d"
 
   url "https://github.com/zaiinehaniel/dayshift/releases/download/v#{version}/Dayshift_#{version}_#{arch}.dmg"
   name "Dayshift"
-  desc "Runs coding agents (Claude Code, Codex) in parallel tasks with native approvals"
+  desc "Runs Claude Code in parallel tasks with native approvals"
   homepage "https://github.com/zaiinehaniel/dayshift"
 
   livecheck do
