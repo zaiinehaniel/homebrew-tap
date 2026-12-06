@@ -1,9 +1,9 @@
 cask "dayshift" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "3a425edbf730ccd2546de52851565e71b9bdc782c45a4ed3dcc38078b9e38ec5",
-         intel: "4263aa7630b81f33d88c0f0a1520137659d4e26fcf63568f8d72cfe847404b0f"
+  version "0.1.1"
+  sha256 arm:   "5616b081578058f3e88c124b26113c4f3f3f38493c42cf4610f035d55ebbadc6",
+         intel: "00b097aa57fac3bfa2605d0631ecf578d9f6a4de59c8f89feda615023c9c7def"
 
   url "https://github.com/zaiinehaniel/dayshift/releases/download/v#{version}/Dayshift_#{version}_#{arch}.dmg"
   name "Dayshift"
@@ -19,6 +19,7 @@ cask "dayshift" do
   depends_on macos: :ventura
 
   app "Dayshift.app"
+  binary "#{appdir}/Dayshift.app/Contents/Resources/dayshift"
 
   # Ainda sem assinatura da Apple: tira a quarentena antes de mover o app, para o macOS abrir sem aviso.
   preflight_steps do
