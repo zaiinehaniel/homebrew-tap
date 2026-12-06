@@ -1,9 +1,9 @@
 cask "dayshift" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.2"
-  sha256 arm:   "a64cbc3bf7ce71866ae0fbec75f3495d9994eb984aedf23e550496741863a52f",
-         intel: "7a190eabe0bd646467f8bc8c256827ca799fca4757299027881fa3752c903717"
+  version "0.3.0"
+  sha256 arm:   "63efedf3088dea1f3a46152c8ee98d81e2b2ec51a36e4bd234858d1f1603a669",
+         intel: ""
 
   url "https://github.com/zaiinehaniel/dayshift/releases/download/v#{version}/Dayshift_#{version}_#{arch}.dmg"
   name "Dayshift"
